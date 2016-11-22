@@ -41,8 +41,9 @@ SVGのベクトル描画機能は[https://github.com/canvg/canvg canvg]のpath�
 ===追加・拡張された機能：===
 ====フレームワークの呼び出し====
 本フレームワークを用いる場合、SVGMapコンテンツをブラウザに直接読み込ませることはできません。フレームワークを動作させるhtmlコンテンツ(WebApps)を準備し、そこからSVGMapコンテンツを呼び出します。利用者には、このhtmlコンテンツのURLを告知します。このhtmlコンテンツを以降ルートhtml文書と呼ぶことにします。
-;htmlコンテンツには以下の要素を配置します。
-: フレームワークを実装したjavascriptコードを読み込むscript要素
+
+htmlコンテンツには以下の要素を配置します。
+;フレームワークを実装したjavascriptコードを読み込むscript要素
  <script type="text/javascript" src="SVGMapLv0.1_r12.js"></script>
 
 ;SVGMapコンテンツを配置するためのdiv要素。
