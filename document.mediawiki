@@ -9,7 +9,7 @@
 ===地理座標系の扱い方===
 SVG2では地理空間座標を記述するスペック(metadata geospatial coordinate systems)が削除されました。これは、W3C SVG仕様の範囲では単なるメタデータであり、ユーザエージェントの振る舞いに何ら影響を及ぼさないことが理由です。　また、JIS SVGMapにおいては、coordinateReferenceSystem 要素が定義され、それに基づくユーザエージェントの振る舞いが規定されていますが、これは一方でW3Cのスペックではないという課題を持ちます。
 
-これを受けて、現在提案されているSVGMapのデータ仕様では、SVG1.1の段階ですでに標準化と実装が行われたスペックを注意深く活用することにより、JIS SVGMapで規定された地理座標系に関する機能の多く（すべてではない）を実現する方法を用いることとしています。（[https://www.w3.org/Graphics/SVG/WG/wiki/Proposals/globalView globalView spec]）
+これを受けて、現在提案されているSVGMapのデータ仕様では、SVG1.1の段階ですでに標準化と実装が行われたスペックを注意深く活用することにより、JIS SVGMapで規定された地理座標系に関する機能のいくつか（すべてではない）を実現する方法を用いることとしています。（[https://www.w3.org/Graphics/SVG/WG/wiki/Proposals/globalView globalView spec]）
 
 　
 ===ウェブアプリケーションによる動的な地図レイヤーと、そのハイパーレイヤリング===
